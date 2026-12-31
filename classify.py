@@ -4,13 +4,13 @@ import time
 from google import genai
 from google.genai import types
 
-LAST_ID = 2000        # process reviews 1 to this number (start small!)
-RESET = False       # True = delete old AI results first
-BATCH_SIZE = 50     # reviews sent in each request
-PAUSE = 13          # seconds to wait between requests
+LAST_ID = 2000
+RESET = False
+BATCH_SIZE = 50
+PAUSE = 13
 
-client = genai.Client()           # reads your key from GEMINI_API_KEY
-MODEL = 'gemini-3.5-flash-lite'        # paste the exact model ID from AI Studio
+client = genai.Client()
+MODEL = 'gemini-3.5-flash-lite'
 
 PROMPT = '''You are analysing customer reviews for an online clothing retailer.
 Below are several reviews, one per line, each starting with its review_id.
